@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>초록불 지도 — 건너기 전에, 남은 초부터.</title>
+<meta name="description" content="전국 횡단보도·신호등 104,696곳을 지도에 담았어요. 서울 실시간 보행신호, 도보 판정, 5초 전 알림, 원탭 풀 사이클 측정까지. 무료, 앱 설치 없음.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="초록불 지도">
+<meta property="og:title" content="초록불 지도 — 건너기 전에, 남은 초부터.">
+<meta property="og:description" content="전국 104,696곳 보행신호 지도. 서울 실시간 보행신호, 도보 판정, 5초 전 알림. 무료 · 앱 설치 없음.">
+<meta property="og:url" content="https://homy-ppd.github.io/kr-signal-landing/">
+<meta property="og:image" content="https://homy-ppd.github.io/kr-signal-landing/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+<!-- ─────────── 슬림 헤더 ─────────── -->
+<header class="hdr" id="top">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="초록불 지도 맨 위로">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand-name">초록불 지도</span>
+      <span class="brand-sub">전국 보행신호 지도</span>
+    </a>
+    <nav class="nav" aria-label="주요 섹션">
+      <a href="#features">특징</a>
+      <a href="#live">실시간</a>
+      <a href="#data">데이터</a>
+      <a href="#share">공유</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="https://homy-ppd.github.io/kr-signal/" target="_blank" rel="noopener">지도 열기</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ─────────── 히어로 ─────────── -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>공공데이터 기반 · 전국 104,696곳</p>
+        <h1 id="heroTitle">건너기 전에,<br><span class="hl">남은 초</span>부터.</h1>
+        <p class="lead">전국 횡단보도와 신호등 104,696곳을 지도에 담았어요. 서울 일부 교차로는 실시간 보행신호로 남은 시간을 알려 주고, 지금 출발하면 건널 수 있는지 도보 속도로 계산해 드려요.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-lg" href="https://homy-ppd.github.io/kr-signal/" target="_blank" rel="noopener">
+            초록불 지도 열기
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <button class="btn btn-ghost btn-lg" type="button" data-copy-url>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.5-1.5"/></svg>
+            링크 복사
+          </button>
+        </div>
+        <p class="tiny-note">무료 <span aria-hidden="true">·</span> 앱 설치 없음 <span aria-hidden="true">·</span> 로그인은 기록을 남길 때만</p>
+      </div>
+
+      <div class="hero-visual reveal" style="--d:.12s">
+        <div class="phone-glow" aria-hidden="true"></div>
+        <div class="phone-tabs" role="tablist" aria-label="앱 화면 미리보기">
+          <button class="ptab is-on" type="button" role="tab" id="tab-detail" aria-selected="true" aria-controls="phonePanel" data-shot="detail">실시간 상세</button>
+          <button class="ptab" type="button" role="tab" id="tab-home" aria-selected="false" aria-controls="phonePanel" data-shot="home" tabindex="-1">주변 신호</button>
+          <button class="ptab" type="button" role="tab" id="tab-my" aria-selected="false" aria-controls="phonePanel" data-shot="my" tabindex="-1">MY</button>
+        </div>
+        <div class="phone" id="phonePanel" role="tabpanel" aria-labelledby="tab-detail">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <img class="phone-shot is-on" data-shot="detail" src="assets/shot-detail.webp" width="600" height="1298" alt="망원역 교차로 상세 화면 — 실시간 보행신호 72초, 이번엔 기다렸다 다음 초록불 추천, 5초 전 알림 버튼" fetchpriority="high">
+              <img class="phone-shot" data-shot="home" src="assets/shot-home.webp" width="600" height="1298" alt="주변 신호 화면 — 지도와 가까운 순서의 주요 신호 목록" loading="lazy">
+              <img class="phone-shot" data-shot="my" src="assets/shot-my.webp" width="600" height="1298" alt="MY 화면 — 내 보정, 내 댓글, 즐겨찾기와 자주 건너는 곳" loading="lazy">
+            </div>
+          </div>
+        </div>
+        <span class="float-chip fc-live" aria-hidden="true"><b><span class="live-dot"></span>서울 실시간</b><small>보행신호 · 참고용</small></span>
+        <span class="float-chip fc-alert" aria-hidden="true">
+          <b><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg>5초 전 알림</b><small>바뀌기 5초 전에</small>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── 핵심 숫자 3칸 ─────────── -->
+  <section class="stats" aria-label="숫자로 보는 초록불 지도">
+    <div class="container stats-grid">
+      <div class="stat reveal">
+        <div class="stat-num" data-count="104696" data-suffix="+">104,696<span class="plus">+</span></div>
+        <div class="stat-label">수록된 횡단보도·신호등 지점</div>
+      </div>
+      <div class="stat reveal" style="--d:.08s">
+        <div class="stat-num" data-count="93" data-suffix="">93</div>
+        <div class="stat-label">지원 지역 (시·군·구)</div>
+      </div>
+      <div class="stat reveal" style="--d:.16s">
+        <div class="stat-num">0<span class="unit">원</span></div>
+        <div class="stat-label">완전 무료 · 앱 설치 없음</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── 주요 기능 ─────────── -->
+  <section class="section" id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="kicker">주요 기능</p>
+        <h2 class="sec-title" id="featuresTitle">건너는 순간에 필요한 것만.</h2>
+        <p class="sec-lead">지도에 남은 초를 띄우고, 걸음으로 판단하고, 틀린 값은 함께 고칩니다.</p>
+      </div>
+
+      <!-- 1. 실시간 연동 -->
+      <div class="feature" id="live">
+        <div class="feature-visual reveal">
+          <div class="live-panel">
+            <div class="lp-switch" role="tablist" aria-label="실시간 연동 예시 전환">
+              <button class="lp-btn is-on" type="button" role="tab" id="lpTabSeoul" aria-selected="true" aria-controls="lpPanelSeoul" data-live="seoul">서울 보행신호</button>
+              <button class="lp-btn" type="button" role="tab" id="lpTabUlsan" aria-selected="false" aria-controls="lpPanelUlsan" data-live="ulsan" tabindex="-1">울산 차량신호</button>
+            </div>
+
+            <div class="lp-card lp-seoul" id="lpPanelSeoul" role="tabpanel" aria-labelledby="lpTabSeoul" data-live="seoul">
+              <div class="lp-head">
+                <span class="badge badge-green"><span class="live-dot" aria-hidden="true"></span>실시간 보행신호 · 참고용</span>
+                <span class="lp-src">서울 T-Data 10381</span>
+              </div>
+              <div class="lp-main">
+                <span class="brand-mark lg" aria-hidden="true"><i></i><i></i><i></i></span>
+                <div class="lp-num">72<span>초</span></div>
+                <div class="lp-what"><b>보행 실시간</b><small>지금 빨강 · 다음 초록까지 72초</small></div>
+              </div>
+              <p class="lp-note">망원역(연등) 교차로 예 · 지금 보고 있는 교차로만 10초마다 새로 조회해요.</p>
+            </div>
+
+            <div class="lp-card lp-ulsan" id="lpPanelUlsan" role="tabpanel" aria-labelledby="lpTabUlsan" data-live="ulsan" hidden>
+              <div class="lp-head">
+                <span class="badge badge-amber">실시간 차량신호 · 참고용</span>
+                <span class="lp-src">행안부 15157604</span>
+              </div>
+              <div class="lp-main">
+                <span class="lp-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15.5v-3.2l2-4.3h12l2 4.3v3.2"/><path d="M4 12.3h16"/><circle cx="7.6" cy="16.4" r="1.7"/><circle cx="16.4" cy="16.4" r="1.7"/></svg></span>
+                <div class="lp-num">394<span>곳</span></div>
+                <div class="lp-what"><b>울산 차량신호</b><small>399개 교차로 중 값이 있는 곳</small></div>
+              </div>
+              <p class="lp-warn"><b>보행신호 아님</b> · 직진·좌회전 차량신호예요. 참고용으로만 봐 주세요.</p>
+            </div>
+          </div>
+        </div>
+        <div class="feature-copy reveal" style="--d:.1s">
+          <p class="kicker">실시간 연동</p>
+          <h3>어떤 곳은, 지금 이 순간의 신호까지.</h3>
+          <p>서울에서는 T-Data 실시간 보행신호를 연동해 교차로의 남은 초를 보여 주고, 울산에서는 394개 교차로의 실시간 차량신호를 함께 띄워요. 실시간 값은 모두 참고용이에요.</p>
+          <ul class="checks">
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>서울 실시간 보행신호</b> — 확인된 17개 구, 지금 보고 있는 교차로만 온디맨드로 조회해요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>울산 실시간 차량신호 394곳</b> — 직진·좌회전 차량신호로, 보행신호가 아니에요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>세 가지 배지</b> — 실시간 연동 · 주민 실측 · 예시값을 구분해서 보여 드려요.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 2. 도보 판정 · 5초 전 알림 -->
+      <div class="feature rev">
+        <div class="feature-visual reveal">
+          <div class="judge-card">
+            <div class="jc-top">
+              <span class="jc-chip">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4.2" r="1.9"/><path d="M11.5 8.2l-2.2 4.6 2.7 2.5-1.3 4.9"/><path d="M11.5 8.2l4 1.3 2.1 3.4"/><path d="M12 15.3l3.4 4.9"/></svg>
+                지금 건널 수 있을까?
+              </span>
+              <span class="demo-tag">화면 예시</span>
+            </div>
+            <div class="jc-state">
+              <span class="jc-dot" id="jcDot" data-tone="green" aria-hidden="true"></span>
+              <b id="jcState">남은 초록 15초</b>
+            </div>
+            <div class="jc-bar" aria-hidden="true"><i id="jcBar" style="width:75%"></i></div>
+            <p class="jc-detail" id="jcDetail">약 14m · 보통 걸음 12초 · 빠른 걸음 8초 · 남은 초록 15초</p>
+            <div class="jc-verdict" id="jcVerdict" data-tone="go">여유롭게 건널 수 있어요</div>
+            <div class="jc-chips" role="group" aria-label="도보 판정 예시 상태">
+              <button class="jc-chip-btn is-on" type="button" data-judge="green15" aria-pressed="true">초록 15초</button>
+              <button class="jc-chip-btn" type="button" data-judge="green9" aria-pressed="false">초록 9초</button>
+              <button class="jc-chip-btn" type="button" data-judge="red72" aria-pressed="false">빨강 72초</button>
+            </div>
+          </div>
+
+          <button class="alert-card" type="button" id="alertDemo" aria-pressed="false">
+            <span class="ac-left">
+              <span class="ac-dot" aria-hidden="true"></span>
+              <span>
+                <b>5초 전 알림</b>
+                <small id="alertDemoText">신호가 바뀌기 5초 전에 소리·진동으로 알려 줘요</small>
+              </span>
+            </span>
+            <span class="ac-switch" aria-hidden="true"><i></i></span>
+          </button>
+        </div>
+        <div class="feature-copy reveal" style="--d:.1s">
+          <p class="kicker">도보 판정 · 5초 전 알림</p>
+          <h3>지금 뜨면 건널 수 있을까? 걸음으로 계산해요.</h3>
+          <p>위치를 켜면 지금 서 있는 곳에서 교차로까지 거리를 재서, 보통 걸음(1.2m/s)과 빠른 걸음(1.7m/s)으로 건너는 데 걸리는 시간을 계산해요. 남은 초록과 비교해 세 가지로 알려 드려요.</p>
+          <ul class="checks">
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>여유롭게 건널 수 있어요</b> — 보통 걸음으로도 충분해요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>서두르면 가능해요</b> — 빠른 걸음이면 건널 수 있어요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>이번엔 기다렸다 다음 초록불 추천</b> — 빨강이거나 시간이 모자라요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>5초 전 알림</b> — 신호가 바뀌기 5초 전에 소리·진동으로 알려 줘요.</span></li>
+          </ul>
+          <p class="fineprint">예시값에는 억지로 판정하지 않고, 실측·실시간 신호에만 보여 드려요.</p>
+        </div>
+      </div>
+
+      <!-- 3. 함께 만드는 지도 -->
+      <div class="feature">
+        <div class="feature-visual reveal">
+          <div class="wizard-card">
+            <div class="jc-top">
+              <span class="jc-chip">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+                원탭 풀 사이클 측정
+              </span>
+              <span class="demo-tag">화면 예시</span>
+            </div>
+            <ol class="wz-steps">
+              <li class="is-on"><span class="wz-n" aria-hidden="true">1</span><div><b>초록 켜졌어요</b><small>초록이 켜진 순간 누르세요</small></div></li>
+              <li><span class="wz-n" aria-hidden="true">2</span><div><b>깜빡여요</b><small>건너뛰어도 돼요</small></div></li>
+              <li><span class="wz-n" aria-hidden="true">3</span><div><b>빨강 켜졌어요</b><small>빨강이 켜진 순간 누르세요</small></div></li>
+              <li><span class="wz-n" aria-hidden="true">4</span><div><b>다시 초록!</b><small>한 주기 완성 · 0.1초 단위</small></div></li>
+            </ol>
+            <div class="wz-sum"><span>초록 32초</span><span>깜빡임 4초</span><span>빨강 68초</span><b>총 주기 104초</b></div>
+          </div>
+
+          <div class="lock-card">
+            <span class="lk-ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.7a4 4 0 0 1 8 0v2.8"/></svg></span>
+            <div>
+              <b>실시간 API 연동 신호는 로그인해도 수정할 수 없어요</b>
+              <p>공식 실시간 값은 그대로 두고, 보정은 주민 실측·예시값에만 쌓여요. 지금은 API 응답이 오래되면 배지가 「연동 지연」으로 바뀌어요.</p>
+            </div>
+          </div>
+        </div>
+        <div class="feature-copy reveal" style="--d:.1s">
+          <p class="kicker">함께 만드는 지도</p>
+          <h3>틀린 초는 주민이 현장에서 함께 맞춰요.</h3>
+          <p>공공데이터에 초가 없거나 실제와 다르면, 현장에서 큰 버튼을 한 번씩 누르는 것만으로 주기를 재요. 보정과 제보는 함께 검증하고, 이상한 글은 서로 지켜요.</p>
+          <ul class="checks">
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>원탭 풀 사이클 측정기</b> — 초록 → 깜빡임 → 빨강 → 다시 초록, 큰 버튼 하나로 0.1초까지.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>숫자 입력</b> — 전광판에 보이는 남은 초를 직접 넣을 수도 있어요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>로그인 기반 공동 보정</b> — 로그인하면 보정·댓글·즐겨찾기가 계정에 저장되고, 다른 사람의 보정과 바로 맞춰져요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>댓글·제보 모더레이션</b> — 광고·스팸은 필터에서 걸러지고, 서로 다른 3명이 신고하면 자동으로 가려져요.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 작은 편의 기능 -->
+      <div class="mini-grid">
+        <div class="mini-card reveal">
+          <span class="mi-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 1 1-2.6-6.1"/><path d="M20.5 4.5v4h-4"/></svg></span>
+          <h4>360° 지도 회전</h4>
+          <p>두 손가락으로 비틀거나 Shift+드래그로 돌려요. 나침반을 누르면 정북으로 돌아와요.</p>
+        </div>
+        <div class="mini-card reveal" style="--d:.06s">
+          <span class="mi-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.6l2.6 5.3 5.9.8-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.8z"/></svg></span>
+          <h4>즐겨찾기</h4>
+          <p>자주 건너는 곳을 별표로 저장하고, MY 탭에서 한 번에 열어요.</p>
+        </div>
+        <div class="mini-card reveal" style="--d:.12s">
+          <span class="mi-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M8.2 10.8l7.6-4M8.2 13.2l7.6 4"/></svg></span>
+          <h4>공유 링크</h4>
+          <p>교차로마다 링크가 있어요. 단톡방에 붙여 넣으면 그 신호로 바로 열려요.</p>
+        </div>
+        <div class="mini-card reveal" style="--d:.18s">
+          <span class="mi-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 3.6 4.1 10.4l6.4 2.7 2.7 6.4 7.2-15.9Z"/></svg></span>
+          <h4>내 주변 신호</h4>
+          <p>지도 중심에서 가까운 순서로 주요 신호를 보여 줘요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── 안전 & 데이터 출처 ─────────── -->
+  <section class="section section-data" id="data" aria-labelledby="dataTitle">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="kicker">안전 &amp; 데이터</p>
+        <h2 class="sec-title" id="dataTitle">정직하게, 출처와 한계까지.</h2>
+        <p class="sec-lead">초록불 지도는 공공데이터 위에 만들어요. 어떤 데이터를 어떻게 쓰는지, 어디까지 믿을 수 있는지 있는 그대로 적어 둡니다.</p>
+      </div>
+
+      <div class="safety-callout reveal">
+        <span class="sc-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l7.5 3v5.2c0 4.6-3.2 7.8-7.5 8.8-4.3-1-7.5-4.2-7.5-8.8V6.5z"/><path d="M12 8.6v4.2"/><circle cx="12" cy="15.9" r=".7" fill="currentColor" stroke="none"/></svg></span>
+        <div>
+          <b>실제 보행 신호를 반드시 눈으로 확인하세요.</b>
+          <p>이 지도는 참고용이에요. 화면의 남은 초는 실제 신호와 조금 다를 수 있고, 실시간 연동이 끊기면 마지막으로 받은 값이 남아요. 휴대폰을 보며 길을 건너지 말고, 신호등과 주변 차량을 눈으로 확인한 뒤 건너세요.</p>
+        </div>
+      </div>
+
+      <div class="src-list reveal" role="list" aria-label="데이터 출처">
+        <div class="src-row" role="listitem">
+          <span class="src-id">15028201</span>
+          <div class="src-main"><b>전국횡단보도표준데이터</b><small>공공데이터포털 · 전국 횡단보도 위치와 유형</small></div>
+          <span class="src-meta">58,852건<br>기준일 2026-11-19</span>
+        </div>
+        <div class="src-row" role="listitem">
+          <span class="src-id">15028198</span>
+          <div class="src-main"><b>전국신호등표준데이터</b><small>공공데이터포털 · 신호등 위치</small></div>
+          <span class="src-meta">78,717행 → 45,212지점<br>기준일 2026-11-25</span>
+        </div>
+        <div class="src-row" role="listitem">
+          <span class="src-id">10381</span>
+          <div class="src-main"><b>서울 실시간 보행신호</b><small>서울 T-Data · 신호제어기 신호정보 및 잔여시간 현시 정보</small></div>
+          <span class="src-meta">확인된 17개 구<br>실시간 조회 · 참고용</span>
+        </div>
+        <div class="src-row" role="listitem">
+          <span class="src-id">15157604</span>
+          <div class="src-main"><b>울산 실시간 차량신호</b><small>행정안전부 · 전국 통합 교통안전 신호등 실시간 정보</small></div>
+          <span class="src-meta">394곳<br>참고용 · 보행신호 아님</span>
+        </div>
+      </div>
+
+      <div class="cov-note reveal">
+        <p><b>수록 현황</b> — 전국 <b>104,696곳 · 93개 지역</b>(시·군·구)이에요. 표준데이터는 지자체가 제출한 현황이라 지역 편차가 커요. 부산·대구는 아직 수록된 지점이 없고, 서울도 일부 자치구만 들어 있어요. 비어 있는 지역은 순차적으로 보강할 계획이에요.</p>
+        <p class="cov-sub">지도는 카카오맵을 사용해요. 공공데이터포털의 데이터는 출처를 밝혀 이용해요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── 공유 카드 & QR ─────────── -->
+  <section class="section" id="share" aria-labelledby="shareTitle">
+    <div class="container share-grid">
+      <div class="share-visual reveal">
+        <div class="share-card" id="shareCard">
+          <div class="sc-top">
+            <span class="brand-mark lg" aria-hidden="true"><i></i><i></i><i></i></span>
+            <div><b>초록불 지도</b><span class="sub">전국 보행신호 지도</span></div>
+          </div>
+          <p class="sc-headline">건너기 전에,<br>남은 초부터.</p>
+          <div class="sc-body">
+            <div class="sc-qr">
+              <svg viewBox="-4 -4 37 37" role="img" aria-label="초록불 지도 링크 QR 코드" shape-rendering="crispEdges">
+                <rect x="-4" y="-4" width="37" height="37" fill="#ffffff"/>
+                <path d="M0,0h7v1h-7zM11,0h1v1h-1zM13,0h1v1h-1zM18,0h3v1h-3zM22,0h7v1h-7zM0,1h1v1h-1zM6,1h1v1h-1zM9,1h1v1h-1zM11,1h5v1h-5zM17,1h2v1h-2zM20,1h1v1h-1zM22,1h1v1h-1zM28,1h1v1h-1zM0,2h1v1h-1zM2,2h3v1h-3zM6,2h1v1h-1zM8,2h1v1h-1zM10,2h1v1h-1zM14,2h3v1h-3zM18,2h1v1h-1zM20,2h1v1h-1zM22,2h1v1h-1zM24,2h3v1h-3zM28,2h1v1h-1zM0,3h1v1h-1zM2,3h3v1h-3zM6,3h1v1h-1zM8,3h3v1h-3zM12,3h1v1h-1zM17,3h2v1h-2zM20,3h1v1h-1zM22,3h1v1h-1zM24,3h3v1h-3zM28,3h1v1h-1zM0,4h1v1h-1zM2,4h3v1h-3zM6,4h1v1h-1zM8,4h1v1h-1zM10,4h3v1h-3zM16,4h5v1h-5zM22,4h1v1h-1zM24,4h3v1h-3zM28,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM15,5h3v1h-3zM22,5h1v1h-1zM28,5h1v1h-1zM0,6h7v1h-7zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM18,6h1v1h-1zM20,6h1v1h-1zM22,6h7v1h-7zM8,7h1v1h-1zM10,7h1v1h-1zM12,7h1v1h-1zM15,7h1v1h-1zM18,7h1v1h-1zM0,8h1v1h-1zM2,8h5v1h-5zM11,8h2v1h-2zM15,8h1v1h-1zM17,8h1v1h-1zM19,8h1v1h-1zM22,8h5v1h-5zM2,9h2v1h-2zM7,9h1v1h-1zM9,9h1v1h-1zM11,9h3v1h-3zM16,9h7v1h-7zM24,9h1v1h-1zM28,9h1v1h-1zM2,10h1v1h-1zM6,10h2v1h-2zM12,10h4v1h-4zM18,10h1v1h-1zM22,10h3v1h-3zM0,11h1v1h-1zM2,11h1v1h-1zM5,11h1v1h-1zM9,11h5v1h-5zM16,11h1v1h-1zM20,11h1v1h-1zM25,11h1v1h-1zM27,11h1v1h-1zM0,12h2v1h-2zM3,12h4v1h-4zM8,12h1v1h-1zM14,12h1v1h-1zM17,12h1v1h-1zM20,12h1v1h-1zM23,12h1v1h-1zM25,12h2v1h-2zM0,13h2v1h-2zM4,13h1v1h-1zM7,13h1v1h-1zM9,13h1v1h-1zM12,13h1v1h-1zM16,13h5v1h-5zM22,13h3v1h-3zM28,13h1v1h-1zM5,14h4v1h-4zM11,14h1v1h-1zM15,14h3v1h-3zM20,14h2v1h-2zM23,14h4v1h-4zM0,15h5v1h-5zM7,15h5v1h-5zM14,15h1v1h-1zM16,15h1v1h-1zM21,15h1v1h-1zM23,15h1v1h-1zM27,15h1v1h-1zM0,16h2v1h-2zM5,16h3v1h-3zM9,16h1v1h-1zM11,16h2v1h-2zM15,16h1v1h-1zM17,16h3v1h-3zM25,16h2v1h-2zM0,17h1v1h-1zM4,17h2v1h-2zM8,17h1v1h-1zM11,17h4v1h-4zM16,17h5v1h-5zM22,17h3v1h-3zM26,17h1v1h-1zM28,17h1v1h-1zM0,18h1v1h-1zM2,18h1v1h-1zM5,18h2v1h-2zM8,18h2v1h-2zM11,18h1v1h-1zM13,18h5v1h-5zM20,18h2v1h-2zM23,18h1v1h-1zM26,18h1v1h-1zM0,19h1v1h-1zM2,19h2v1h-2zM5,19h1v1h-1zM7,19h2v1h-2zM12,19h2v1h-2zM15,19h1v1h-1zM19,19h3v1h-3zM23,19h1v1h-1zM27,19h1v1h-1zM0,20h1v1h-1zM4,20h1v1h-1zM6,20h1v1h-1zM8,20h1v1h-1zM14,20h1v1h-1zM17,20h1v1h-1zM20,20h5v1h-5zM26,20h3v1h-3zM8,21h4v1h-4zM16,21h3v1h-3zM20,21h1v1h-1zM24,21h5v1h-5zM0,22h7v1h-7zM10,22h1v1h-1zM12,22h1v1h-1zM15,22h6v1h-6zM22,22h1v1h-1zM24,22h3v1h-3zM0,23h1v1h-1zM6,23h1v1h-1zM8,23h1v1h-1zM14,23h1v1h-1zM19,23h2v1h-2zM24,23h1v1h-1zM0,24h1v1h-1zM2,24h3v1h-3zM6,24h1v1h-1zM8,24h1v1h-1zM10,24h1v1h-1zM15,24h3v1h-3zM20,24h5v1h-5zM26,24h1v1h-1zM0,25h1v1h-1zM2,25h3v1h-3zM6,25h1v1h-1zM8,25h3v1h-3zM12,25h1v1h-1zM14,25h1v1h-1zM16,25h1v1h-1zM20,25h1v1h-1zM25,25h4v1h-4zM0,26h1v1h-1zM2,26h3v1h-3zM6,26h1v1h-1zM8,26h1v1h-1zM11,26h3v1h-3zM15,26h13v1h-13zM0,27h1v1h-1zM6,27h1v1h-1zM9,27h2v1h-2zM13,27h4v1h-4zM18,27h1v1h-1zM20,27h1v1h-1zM24,27h2v1h-2zM27,27h1v1h-1zM0,28h7v1h-7zM8,28h1v1h-1zM10,28h4v1h-4zM17,28h2v1h-2zM21,28h1v1h-1zM26,28h1v1h-1z" fill="#111827"/>
+              </svg>
+            </div>
+            <div class="sc-info">
+              <span class="sc-url">homy-ppd.github.io/<wbr>kr-signal</span>
+              <ul>
+                <li>전국 104,696곳 · 93개 지역</li>
+                <li>서울 실시간 보행신호</li>
+                <li>도보 판정 · 5초 전 알림</li>
+                <li>무료 · 앱 설치 없음</li>
+              </ul>
+            </div>
+          </div>
+          <p class="sc-foot">실제 보행 신호를 반드시 눈으로 확인하세요 · 참고용</p>
+        </div>
+      </div>
+      <div class="share-copy reveal" style="--d:.1s">
+        <p class="kicker">공유</p>
+        <h2 class="sec-title" id="shareTitle">인스타·단톡방에<br>바로 공유하세요.</h2>
+        <p class="sec-lead">왼쪽 카드를 캡처해 인스타 스토리나 단톡방에 올리면 돼요. QR을 찍어도, 링크를 눌러도 같은 지도가 열려요.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary btn-lg" type="button" data-copy-url>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.5-1.5"/></svg>
+            홍보 링크 복사
+          </button>
+          <a class="btn btn-ghost btn-lg" href="https://homy-ppd.github.io/kr-signal/" target="_blank" rel="noopener">지도 열기</a>
+        </div>
+        <p class="share-url"><span>복사되는 링크</span><code>https://homy-ppd.github.io/kr-signal/</code></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────── FAQ ─────────── -->
+  <section class="section section-faq" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="kicker">FAQ</p>
+        <h2 class="sec-title" id="faqTitle">자주 묻는 질문</h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <h3 class="faq-q-h"><button class="faq-q" type="button" id="faq-q1" aria-expanded="false" aria-controls="faq-a1"><span>무료인가요?</span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+          <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div class="faq-a-in"><p>네, 완전 무료예요. 결제도 광고도 없어요. 공공데이터와 지도 위에서 돌아가는 웹앱이라 앱을 설치하거나 로그인하지 않아도 지도를 바로 볼 수 있어요.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q-h"><button class="faq-q" type="button" id="faq-q2" aria-expanded="false" aria-controls="faq-a2"><span>앱 설치해야 하나요?</span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+          <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div class="faq-a-in"><p>아니요. 휴대폰이나 PC 브라우저에서 링크만 열면 바로 써요. 로그인 없이도 즐겨찾기와 측정 기록이 내 기기에 저장되고, 로그인하면 보정·댓글·즐겨찾기가 계정에 쌓이고 다른 사람의 보정과 실시간으로 맞춰져요.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q-h"><button class="faq-q" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3"><span>우리 동네는 왜 예시값인가요?</span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+          <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div class="faq-a-in"><p>지자체가 실시간 신호를 공개하지 않는 곳은 남은 시간을 알 수 없어요. 그래서 공공데이터에 있는 위치와 이름은 그대로 보여 주고, 초는 「예시값」이라고 표시해요. 현장에서 측정하면 「주민 실측」으로 바뀌고, 실시간 API와 연결된 곳은 「실시간 연동」으로 표시돼요.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q-h"><button class="faq-q" type="button" id="faq-q4" aria-expanded="false" aria-controls="faq-a4"><span>잘못된 신호는 어떻게 고치나요?</span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+          <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div class="faq-a-in"><p>교차로를 열고 「신호 맞추기」 탭에서 초록 → 깜빡임 → 빨강 → 다시 초록을 큰 버튼으로 한 번씩 눌러 주면 풀 사이클이 측정돼요. 전광판 숫자를 직접 입력할 수도 있어요. 다만 실시간 API와 연동된 신호는 공식 값이라 로그인해도 수정할 수 없어요.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q-h"><button class="faq-q" type="button" id="faq-q5" aria-expanded="false" aria-controls="faq-a5"><span>신호 값은 얼마나 정확한가요?</span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+          <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div class="faq-a-in"><p>공공데이터포털 표준데이터(2026년 11월 기준)를 기반으로 하고, 실시간 값도 참고용이에요. 실제 신호는 교통 상황에 따라 바뀔 수 있어요. 건너기 전에는 반드시 신호등을 눈으로 확인하세요.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ─────────── 푸터 ─────────── -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="f-brand">
+      <span class="brand">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-name">초록불 지도</span>
+      </span>
+      <p>전국 횡단보도·신호등을 지도에 담고, 주민이 함께 보행신호 시간을 맞추는 참고용 서비스예요.</p>
+    </div>
+    <nav class="f-col" aria-label="서비스">
+      <b>서비스</b>
+      <a href="https://homy-ppd.github.io/kr-signal/" target="_blank" rel="noopener">초록불 지도 열기</a>
+      <a href="#features">주요 기능</a>
+      <a href="#live">실시간 연동</a>
+      <a href="#share">공유 카드</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </nav>
+    <div class="f-col">
+      <b>데이터 출처</b>
+      <a href="https://www.data.go.kr/data/15028201/standard.do" target="_blank" rel="noopener">전국횡단보도표준데이터 (15028201)</a>
+      <a href="https://www.data.go.kr/data/15028198/standard.do" target="_blank" rel="noopener">전국신호등표준데이터 (15028198)</a>
+      <a href="https://www.data.go.kr/data/15157604/openapi.do" target="_blank" rel="noopener">전국 통합 교통안전 신호등 실시간 정보 (15157604)</a>
+      <a href="https://t-data.seoul.go.kr/dataprovide/trafficdataviewopenapi.do?data_id=10381" target="_blank" rel="noopener">서울 T-Data 실시간 신호 정보 (10381)</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2027 초록불 지도 · 비상업·참고용 서비스</span>
+    <span>지도 © Kakao · 실제 보행 신호를 반드시 눈으로 확인하세요</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
