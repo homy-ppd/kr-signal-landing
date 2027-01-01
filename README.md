@@ -69,7 +69,7 @@ python3 -m http.server 8080
 - 탭 전환(클릭·키보드) · 실시간 스위치 · 도보 판정 3상태 · 알림 토글 · FAQ 5개 · 링크 복사 · CTA 링크 · 앵커 · 카운트업(`214,745+` · `253`)
 - 최신 수치 포함 · 옛 수치·옛 커버리지 문구 0건 · 출처 6종과 영감 링크 분리
 - QR 디코드 == `https://homy-ppd.github.io/kr-signal/` · reduced-motion에서 애니메이션 꺼짐
-- 라이브 배포 후 `https://homy-ppd.github.io/kr-signal-landing/` 에서 데스크톱·모바일 다시 확인
+- 라이브 배포 후 `https://homy-ppd.github.io/kr-signal-landing/` 에서 데스크톱·모바일 다시 확인: **81 / 81 통과** (콘솔 에러 0 · 외부 요청 0 · 최신 수치 포함 · 옛 수치 0건)
 
 ## 배포
 
