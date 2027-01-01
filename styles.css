@@ -1120,6 +1120,170 @@ a:focus-visible, button:focus-visible {
   letter-spacing: 0;
 }
 
+/* ─────────── 홈 화면 추가 가이드 ─────────── */
+.section-install {
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 96px 0;
+}
+.section-install + .section-faq { padding-top: 96px; }
+.install-card {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 28px;
+  background: linear-gradient(180deg, #F5FCF8 0%, var(--white) 46%);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  box-shadow: var(--shadow-soft);
+}
+.ins-tabs {
+  display: flex;
+  width: fit-content;
+  gap: 2px;
+  padding: 4px;
+  margin: 0 auto 22px;
+  background: #E9EDF2;
+  border-radius: 999px;
+}
+.ins-tab {
+  border: 0;
+  background: transparent;
+  height: 40px;
+  padding: 0 22px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color .2s ease, color .2s ease, box-shadow .2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.ins-tab:hover { color: var(--ink-2); }
+.ins-tab.is-on {
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: 0 1px 3px rgba(17, 24, 39, .14);
+}
+.ins-panel {
+  border-radius: 20px;
+  animation: cardIn .32s var(--ease) both;
+}
+.ins-panel:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+}
+.ins-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ins-step {
+  padding: 20px 20px 22px;
+  background: var(--bg);
+  border: 1px solid var(--line-soft);
+  border-radius: 20px;
+}
+.ins-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.ins-ico {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 15px;
+  background: var(--green-soft);
+  color: var(--green-ink);
+}
+.ins-n {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 800;
+  line-height: 1;
+}
+.ins-t {
+  display: block;
+  font-size: 15.5px;
+  font-weight: 800;
+  line-height: 1.42;
+  letter-spacing: -0.028em;
+  color: var(--ink);
+  word-break: keep-all;
+}
+.ins-d {
+  margin-top: 7px;
+  font-size: 13px;
+  line-height: 1.62;
+  font-weight: 600;
+  color: var(--muted);
+  letter-spacing: -0.01em;
+  word-break: keep-all;
+}
+.ins-in {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: -3px;
+  width: 16px;
+  height: 16px;
+  margin: 0 1px;
+  color: var(--ink-2);
+}
+.ins-in svg { display: block; }
+.ins-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 20px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line-soft);
+}
+.ins-tip {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: -0.012em;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+.ins-tip-ico {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--green-soft);
+  color: var(--green-ink);
+}
+.ins-tip-ico svg { display: block; }
+.ins-cta {
+  height: 48px;
+  padding: 0 22px;
+  font-size: 15.5px;
+  border-radius: 14px;
+}
+
 /* ─────────── FAQ ─────────── */
 .section-faq { padding-top: 24px; }
 .faq-list { max-width: 760px; margin: 0 auto; border-top: 1px solid var(--line); }
@@ -1235,6 +1399,44 @@ a:focus-visible, button:focus-visible {
   .share-grid { gap: 44px; }
 }
 
+@media (max-width: 920px) {
+  .nav a.nav-install { display: none; }
+}
+
+@media (max-width: 860px) {
+  .install-card { padding: 22px 18px; border-radius: 24px; }
+  .ins-tabs { width: 100%; margin-bottom: 18px; }
+  .ins-tab { flex: 1; padding: 0 10px; font-size: 13.5px; }
+  .ins-steps { grid-template-columns: 1fr; gap: 10px; }
+  .ins-step {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 15px;
+    padding: 15px 16px 16px 18px;
+    border-radius: 18px;
+  }
+  .ins-top {
+    position: relative;
+    grid-row: 1 / span 2;
+    align-self: start;
+    display: block;
+    margin-bottom: 0;
+  }
+  .ins-ico { width: 44px; height: 44px; border-radius: 14px; }
+  .ins-n {
+    position: absolute;
+    top: -7px;
+    left: -7px;
+    width: 21px;
+    height: 21px;
+    font-size: 11px;
+    box-shadow: 0 0 0 2px var(--bg);
+  }
+  .ins-t { grid-column: 2; align-self: center; font-size: 15px; }
+  .ins-d { grid-column: 2; margin-top: 4px; }
+  .ins-foot { margin-top: 18px; padding-top: 16px; }
+}
+
 @media (max-width: 960px) {
   .float-chip { display: none; }
   .hero-grid {
@@ -1263,6 +1465,8 @@ a:focus-visible, button:focus-visible {
 
 @media (max-width: 720px) {
   .nav { display: none; }
+  .section-install + .section-faq { padding-top: 60px; }
+  .section-install { padding: 64px 0; }
   .hdr-in { gap: 10px; }
   .hdr-in > .btn { margin-left: auto; }
   .brand-sub { display: none; }
@@ -1315,6 +1519,12 @@ a:focus-visible, button:focus-visible {
   .lp-num { font-size: 46px; }
   .jc-verdict { font-size: 14.5px; }
   .wz-sum b { margin-left: 0; }
+  .install-card { padding: 18px 14px; border-radius: 22px; }
+  .ins-tab { height: 38px; font-size: 13px; }
+  .ins-tip { font-size: 13px; align-items: flex-start; }
+  .ins-tip-ico { margin-top: 1px; }
+  .ins-foot { flex-direction: column; align-items: stretch; gap: 14px; }
+  .ins-cta { width: 100%; }
 }
 
 /* ─────────── 모션 최소화 존중 ─────────── */

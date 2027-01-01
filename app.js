@@ -131,6 +131,35 @@
     });
   });
 
+  /* ── 5-b. 홈 화면 추가 가이드 탭 (아이폰 ↔ 안드로이드) ── */
+  var insTabs = $all('.ins-tab');
+  var insPanels = $all('.ins-panel');
+  function selectIns(key, focusTab) {
+    insTabs.forEach(function (b) {
+      var on = b.getAttribute('data-ins') === key;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.tabIndex = on ? 0 : -1;
+      if (on && focusTab) b.focus();
+    });
+    insPanels.forEach(function (p) {
+      p.hidden = p.getAttribute('data-ins') !== key;
+    });
+  }
+  insTabs.forEach(function (btn, idx) {
+    btn.addEventListener('click', function () { selectIns(btn.getAttribute('data-ins')); });
+    btn.addEventListener('keydown', function (e) {
+      var key = e.key;
+      if (key !== 'ArrowRight' && key !== 'ArrowLeft' && key !== 'Home' && key !== 'End') return;
+      e.preventDefault();
+      var next;
+      if (key === 'Home') next = insTabs[0];
+      else if (key === 'End') next = insTabs[insTabs.length - 1];
+      else next = insTabs[(idx + (key === 'ArrowRight' ? 1 : -1) + insTabs.length) % insTabs.length];
+      selectIns(next.getAttribute('data-ins'), true);
+    });
+  });
+
   /* ── 6. 도보 판정 데모 — 앱과 같은 공식(보통 1.2m/s · 빠른 1.7m/s) ── */
   var DIST_M = 14;
   function judgeFor(key) {
