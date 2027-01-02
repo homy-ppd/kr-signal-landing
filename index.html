@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>초록불 지도 — 건너기 전에, 남은 초부터.</title>
-<meta name="description" content="전국 253개 지역 횡단보도·신호등 214,745곳을 지도에 담았어요. 서울 실시간 보행신호, 도보 판정, 5초 전 알림, 원탭 풀 사이클 측정까지. 무료, 앱 설치 없음.">
+<meta name="description" content="전국 253개 지역 횡단보도·신호등 214,745곳을 지도에 담았어요. 서울 실시간 보행신호, 내 길·그린 웨이브, 실제 보행 도로 길안내와 날씨 보정, 초록 P·꾸미기 상점까지. 무료, 앱 설치 없음.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="초록불 지도">
 <meta property="og:title" content="초록불 지도 — 건너기 전에, 남은 초부터.">
-<meta property="og:description" content="전국 253개 지역 214,745곳 보행신호 지도. 서울 실시간 보행신호, 도보 판정, 5초 전 알림. 무료 · 앱 설치 없음.">
+<meta property="og:description" content="전국 253개 지역 214,745곳 보행신호 지도. 서울 실시간 보행신호, 내 길·그린 웨이브, 실제 도로 길안내와 날씨 보정. 무료 · 앱 설치 없음.">
 <meta property="og:url" content="https://homy-ppd.github.io/kr-signal-landing/">
 <meta property="og:image" content="https://homy-ppd.github.io/kr-signal-landing/assets/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -33,6 +33,7 @@
     <nav class="nav" aria-label="주요 섹션">
       <a href="#features">특징</a>
       <a href="#live">실시간</a>
+      <a href="#greenwave">내 길</a>
       <a href="#data">데이터</a>
       <a href="#share">공유</a>
       <a class="nav-install" href="#install">홈 화면</a>
@@ -50,7 +51,7 @@
       <div class="hero-copy reveal">
         <p class="eyebrow"><span class="dot" aria-hidden="true"></span>공공데이터 기반 · 전국 253개 지역 · 214,745곳</p>
         <h1 id="heroTitle">건너기 전에,<br><span class="hl">남은 초</span>부터.</h1>
-        <p class="lead">전국 253개 지역의 횡단보도·신호등 214,745곳을 지도에 담았어요. 서울 17개 구 1,938곳은 실시간 보행신호로 남은 시간을 알려 주고, 지금 출발하면 건널 수 있는지 도보 속도로 계산해 드려요.</p>
+        <p class="lead">전국 253개 지역의 횡단보도·신호등 214,745곳을 지도에 담았어요. 서울 17개 구 1,938곳은 실시간 보행신호로 남은 시간을 알려 주고, 내 길을 저장하면 초록불에 맞춰 출발 시각과 걸어갈 길을 안내해요.</p>
         <div class="cta-row">
           <a class="btn btn-primary btn-lg" href="https://homy-ppd.github.io/kr-signal/" target="_blank" rel="noopener">
             초록불 지도 열기
@@ -111,8 +112,8 @@
     <div class="container">
       <div class="sec-head reveal">
         <p class="kicker">주요 기능</p>
-        <h2 class="sec-title" id="featuresTitle">건너는 순간에 필요한 것만.</h2>
-        <p class="sec-lead">지도에 남은 초를 띄우고, 걸음으로 판단하고, 틀린 값은 함께 고칩니다.</p>
+        <h2 class="sec-title" id="featuresTitle">나서는 순간부터, 건너는 순간까지.</h2>
+        <p class="sec-lead">지도에 남은 초를 띄우고, 초록불에 맞춰 출발 시각을 골라 주고, 걸음으로 건널 수 있는지 판단해요. 틀린 값은 함께 고칩니다.</p>
       </div>
 
       <!-- 1. 실시간 연동 -->
@@ -145,7 +146,7 @@
               <div class="lp-main">
                 <span class="lp-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15.5v-3.2l2-4.3h12l2 4.3v3.2"/><path d="M4 12.3h16"/><circle cx="7.6" cy="16.4" r="1.7"/><circle cx="16.4" cy="16.4" r="1.7"/></svg></span>
                 <div class="lp-num">394<span>곳</span></div>
-                <div class="lp-what"><b>울산 차량신호</b><small>399개 교차로 중 값이 있는 곳</small></div>
+                <div class="lp-what"><b>울산 차량신호</b><small>399개 교차로 중 값이 있는 394곳</small></div>
               </div>
               <p class="lp-warn"><b>보행신호 아님</b> · 직진·좌회전 차량신호예요. 참고용으로만 봐 주세요.</p>
             </div>
@@ -154,12 +155,111 @@
         <div class="feature-copy reveal" style="--d:.1s">
           <p class="kicker">실시간 연동</p>
           <h3>어떤 곳은, 지금 이 순간의 신호까지.</h3>
-          <p>서울 17개 구 1,938곳에서는 T-Data 실시간 보행신호로 남은 초를 보여 주고, 울산에서는 394개 교차로의 실시간 차량신호를 함께 띄워요. 그 밖의 지역은 공공데이터·OSM 위치와 주기, 배지(실시간 연동 · 주민 실측 · 예시값)로 보여 드려요. 실시간 값은 모두 참고용이에요.</p>
+          <p>서울은 확인된 17개 구의 2,058개 교차로 중 1,938곳(94%)에서 T-Data 실시간 보행신호로 남은 초를 보여 줘요. 울산은 399개 교차로 가운데 값이 있는 394곳의 차량신호를 함께 띄웁니다. 그 밖의 지역은 공공데이터·OSM 위치와 주기, 배지(실시간 연동 · 주민 실측 · 예시값)로 보여 드려요. 실시간 값은 모두 참고용이에요.</p>
           <ul class="checks">
-            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>서울 실시간 보행신호</b> — 확인된 17개 구 1,938곳, 지금 보고 있는 교차로만 온디맨드로 조회해요.</span></li>
-            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>울산 실시간 차량신호 394곳</b> — 직진·좌회전 차량신호로, 보행신호가 아니에요.</span></li>
-            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>세 가지 배지</b> — 실시간 연동 · 주민 실측 · 예시값을 구분해서 보여 드려요. 나머지 지역은 위치·주기와 예시값 배지로 표시해요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>서울 실시간 보행신호</b> — 확인된 17개 구 2,058개 교차로 중 1,938곳. 지금 보고 있는 교차로만 온디맨드로 조회해요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>울산 실시간 차량신호 394곳</b> — 399개 교차로 중 값이 있는 곳이에요. 직진·좌회전 차량신호로, 보행신호가 아니에요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>세 가지 배지</b> — 실시간 연동 · 주민 실측 · 예시값을 구분해서 보여 드려요. 응답이 늦어지면 「연동 지연」으로 바뀝니다.</span></li>
           </ul>
+        </div>
+      </div>
+
+      <!-- 2. 내 길 · 그린 웨이브 -->
+      <div class="feature rev" id="greenwave">
+        <div class="feature-visual reveal">
+          <div class="gw-card">
+            <div class="jc-top">
+              <span class="jc-chip">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18c3-6 7-4 9-8s5-5 7-6"/><circle cx="5" cy="18" r="1.5" fill="currentColor" stroke="none"/><circle cx="19" cy="4" r="1.5" fill="currentColor" stroke="none"/></svg>
+                내 길 · 그린 웨이브
+              </span>
+              <span class="demo-tag">화면 예시</span>
+            </div>
+            <div class="gw-now">
+              <div class="gw-ring" aria-hidden="true"><span>12<small>초</small></span></div>
+              <div class="gw-now-copy">
+                <b>12초 뒤 출발하면</b>
+                <p>5곳 중 <strong>5곳</strong> 초록불 · 대기 약 4초</p>
+                <small>지금 출발하면 3곳 · 대기 약 19초</small>
+              </div>
+            </div>
+            <ol class="gw-line">
+              <li><span class="gw-dot" aria-hidden="true"></span><div><b>1 · 횡단보도 앞</b><small>초록 32초 · 통과</small></div></li>
+              <li><span class="gw-dot" aria-hidden="true"></span><div><b>2 · 큰길 건너기</b><small>도착 시 초록 18초 · 통과</small></div></li>
+              <li><span class="gw-dot" aria-hidden="true"></span><div><b>3 · 골목 입구</b><small>도착 시 초록 9초 · 통과</small></div></li>
+              <li><span class="gw-dot" aria-hidden="true"></span><div><b>4 · 도착지 앞</b><small>도착 시 초록 6초 · 통과</small></div></li>
+            </ol>
+          </div>
+          <div class="gw-hud">
+            <span class="gw-hud-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4.2" r="1.9"/><path d="M11.5 8.2l-2.2 4.6 2.7 2.5-1.3 4.9"/><path d="M11.5 8.2l4 1.3 2.1 3.4"/><path d="M12 15.3l3.4 4.9"/></svg></span>
+            <div class="gw-hud-copy">
+              <small>가는 길 안내 · 다음 신호</small>
+              <b>120m 앞 · 지금 걸으면 통과</b>
+              <span>초록 24초 · 5초 전 알림 켜짐</span>
+            </div>
+            <span class="gw-hud-live"><span class="live-dot" aria-hidden="true"></span>안내 중</span>
+          </div>
+        </div>
+        <div class="feature-copy reveal" style="--d:.1s">
+          <p class="kicker">내 길 · 그린 웨이브</p>
+          <h3>언제 나가면 좋을지, 초 단위로 알려 줘요.</h3>
+          <p>자주 가는 곳을 집·학교·학원처럼 저장해 두면, 길 위 보행신호를 1초 단위로 계산해 가장 많이 초록불로 통과하는 출발 시각을 골라요. 출발을 누르면 가는 길 안내 HUD가 다음 신호를 짚어 줍니다.</p>
+          <ul class="checks">
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>최적 출발 시각</b> — 지금 출발하면 몇 곳을 통과하는지, 몇 초 뒤에 나가면 더 많이 통과하는지 보여 줘요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>가는 길 안내 HUD</b> — 지도 위에서 다음 신호의 남은 초와 「지금 걸으면 통과 / 잠깐 대기」를 알려 줘요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>60m 앞·5초 전 알림</b> — 소리와 진동으로 알려 주고, 켜 두면 휴대폰 알림으로도 받아요. 화면을 켜 둔 동안 동작해요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>1초 출발 카드</b> — 지도 위 한 줄 카드에 「지금 나가도 될까?」를 띄워요. 누르면 바로 안내를 시작해요.</span></li>
+          </ul>
+          <p class="fineprint">집·학교 같은 장소와 길, 걸음 속도는 이 기기에만 저장돼요.</p>
+        </div>
+      </div>
+
+      <!-- 3. 실제 도로 보행 길안내 · AI 추천 -->
+      <div class="feature" id="route">
+        <div class="feature-visual reveal">
+          <div class="rt-card">
+            <div class="jc-top">
+              <span class="jc-chip">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 19c0-3 2-4 5-4s5-1 5-4-2-4-5-4"/><circle cx="6" cy="19" r="1.8"/><circle cx="16" cy="15" r="1.8"/></svg>
+                실제 보행 도로
+              </span>
+              <span class="demo-tag">화면 예시</span>
+            </div>
+            <div class="rt-map" aria-hidden="true">
+              <svg viewBox="0 0 440 132" preserveAspectRatio="none">
+                <rect width="440" height="132" fill="#EEF4F1"/>
+                <path d="M0 42H440M0 94H440M92 0V132M258 0V132M372 0V132" stroke="#FFFFFF" stroke-width="10"/>
+                <path d="M40 104 C 96 100, 104 44, 172 48 S 284 108, 404 30" fill="none" stroke="#C9D5DF" stroke-width="5" stroke-dasharray="2 9" stroke-linecap="round"/>
+                <path d="M40 104 C 96 100, 104 44, 172 48 S 284 108, 404 30" fill="none" stroke="#03C75A" stroke-width="4.5" stroke-linecap="round"/>
+                <circle cx="40" cy="104" r="7" fill="#FFFFFF" stroke="#03C75A" stroke-width="3"/>
+                <circle cx="404" cy="30" r="7" fill="#03C75A" stroke="#FFFFFF" stroke-width="3"/>
+              </svg>
+              <span class="rt-pin rt-start">출발</span>
+              <span class="rt-pin rt-end">도착</span>
+            </div>
+            <div class="rt-opts">
+              <div class="rt-opt is-ai">
+                <div class="rt-opt-head"><b>신호 대기 적은 길</b><span class="rt-ai"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.6 6.1 6.6.5-5 4.3 1.5 6.4L12 16.5l-5.7 3.3 1.5-6.4-5-4.3 6.6-.5z"/></svg>AI 추천</span></div>
+                <small>8분 · 보행신호 3곳 · 대기 약 6초</small>
+              </div>
+              <div class="rt-opt">
+                <div class="rt-opt-head"><b>최단 길</b><span class="rt-tag">8분</span></div>
+                <small>보행신호 4곳 · 대기 약 18초</small>
+              </div>
+            </div>
+            <p class="rt-note"><b>AI 한 줄 추천</b> — 신호 대기 적은 길이 좋아요. 최단 길보다 대기가 12초 짧아요.</p>
+          </div>
+        </div>
+        <div class="feature-copy reveal" style="--d:.1s">
+          <p class="kicker">실제 도로 길안내 · AI 추천</p>
+          <h3>건물을 가로지르지 않는, 진짜 걸어갈 길.</h3>
+          <p>출발지와 도착지를 정하면 OpenStreetMap 보행 경로로 실제 도로·골목·횡단보도를 따라가는 길을 찾아요. 후보마다 거리와 신호 대기까지 비교하고, AI가 한 줄로 추천해 줍니다.</p>
+          <ul class="checks">
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>실제 보행 도로</b> — 직선이 아니라 걸을 수 있는 길을 따라가고, 경로 위 30m 안의 보행신호만 골라 담아요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>후보 비교</b> — 최대 3개의 길을 거리·도보 시간·신호 수·최적 출발 대기까지 나란히 보여 줘요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>AI 추천</b> — 후보 숫자만 보내 1~2줄 추천을 받아요. 연결이 안 되면 앱이 직접 계산한 추천으로 대신해요.</span></li>
+          </ul>
+          <p class="fineprint">길을 찾을 때만 출발·도착 좌표가 OpenStreetMap 보행 경로 서버(FOSSGIS)로 전달돼요.</p>
         </div>
       </div>
 
@@ -250,8 +350,60 @@
             <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>숫자 입력</b> — 전광판에 보이는 남은 초를 직접 넣을 수도 있어요.</span></li>
             <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>로그인 기반 공동 보정</b> — 로그인하면 보정·댓글·즐겨찾기가 계정에 저장되고, 다른 사람의 보정과 바로 맞춰져요.</span></li>
             <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>댓글·제보 모더레이션</b> — 광고·스팸은 필터에서 걸러지고, 서로 다른 3명이 신고하면 자동으로 가려져요.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>1탭 오류·변동 제보</b> — 「실측이랑 달라요」·「여기 신호 없음」을 누르면 유형과 신호 ID가 채워진 제보창이 열려요. 보낸 문의는 내 문의에서 고치거나 지울 수 있어요.</span></li>
           </ul>
         </div>
+      </div>
+
+      <!-- 새로 생긴 기능 -->
+      <div class="more-head reveal">
+        <p class="kicker">새로 생긴 기능</p>
+        <h3 class="more-title">알고 쓰면 더 편한 것들.</h3>
+        <p class="more-lead">날씨 보정부터 초록 P, 친구·위치 공유까지. 최근에 더해진 기능이에요.</p>
+      </div>
+
+      <div class="new-grid">
+        <article class="new-card reveal">
+          <span class="mi-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 16.5h9a4 4 0 0 0 .6-7.95A6 6 0 0 0 5.6 9.2 3.7 3.7 0 0 0 7.5 16.5Z"/><path d="M9 19.5v1.5M12 19.5v1.5M15 19.5v1.5"/></svg></span>
+          <h4>날씨 연동 걸음 속도 보정</h4>
+          <p>눈·비·강풍·한파·폭염이면 걸음 속도를 자동으로 줄여, 출발 시각과 도착 예상 시간을 다시 계산해요.</p>
+          <div class="wx-chip" aria-hidden="true">
+            <span class="wx-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/><path d="M9.5 5.2 12 6.8l2.5-1.6M9.5 18.8 12 17.2l2.5 1.6"/></svg></span>
+            <div><b>눈 · -2°C</b><small>보통 1.2 → 날씨 보정 1.02 m/s (-15%)</small></div>
+          </div>
+          <p class="new-note">눈 -15% · 비 -10% · 강풍 -8% · 한파·폭염 -7% · 기본 켜짐</p>
+        </article>
+
+        <article class="new-card reveal" style="--d:.06s">
+          <span class="mi-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M9.8 16.2V8.4h3.1a2.4 2.4 0 0 1 0 4.8H9.8"/></svg></span>
+          <h4>초록 P · 꾸미기 상점 · 동네 정복률</h4>
+          <p>신호를 실측하거나 제보하면 초록 P가 쌓여요. 모은 P로 아바타 스킨·프로필 배경·칭호를 장착하고, 동네 정복률로 우리 동네에서 확인한 신호 비율을 볼 수 있어요.</p>
+          <div class="pt-strip" aria-hidden="true">
+            <span class="pt-chip"><i class="pt-coin">P</i>실측 +10 P</span>
+            <span class="pt-chip">제보 +5 P</span>
+            <span class="pt-chip">연속 출석 보너스</span>
+          </div>
+          <div class="cq-row" aria-hidden="true">
+            <div class="cq-top"><b>우리 동네 정복률</b><span>화면 예시</span></div>
+            <div class="cq-bar"><i style="width:42%"></i></div>
+            <small>확인된 신호 42% · 더 재면 올라가요</small>
+          </div>
+          <p class="new-note">같은 신호 24시간 쿨다운과 하루 상한이 있어요. 꾸미기 아이템 11종 모두 초록 P로만 사요. 쿠폰 교환소는 추후 준비 중이에요.</p>
+        </article>
+
+        <article class="new-card reveal" style="--d:.12s">
+          <span class="mi-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c.6-3.2 2.6-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="9" r="2.3"/><path d="M16 14.4c2.4.2 3.9 1.8 4.4 4.6"/></svg></span>
+          <h4>신뢰 회원 · 친구 · 한시적 위치 공유</h4>
+          <p>친구 코드로 친구를 맺고, 내 길을 공유하거나 잠깐만 내 위치를 보낼 수 있어요. 「집」 같은 민감한 이름은 「출발지」·「도착지」로 자동으로 가려요.</p>
+          <div class="fr-mock" aria-hidden="true">
+            <div class="fr-code"><small>내 친구 코드 · 화면 예시</small><b>KR-U-XXXX</b></div>
+            <div class="fr-pills"><i>3분</i><i>15분</i><i>30분</i><i class="is-off">공유 끄기</i></div>
+          </div>
+          <ul class="new-list">
+            <li>추천 2개 이상 또는 보정 10회 이상이면 <b>신뢰 회원 승급 후보</b></li>
+            <li>위치는 3분·15분·30분만 · 상시 추적 없음 · 이메일 비공개</li>
+          </ul>
+        </article>
       </div>
 
       <!-- 작은 편의 기능 -->
@@ -262,19 +414,29 @@
           <p>두 손가락으로 비틀거나 Shift+드래그로 돌려요. 나침반을 누르면 정북으로 돌아와요.</p>
         </div>
         <div class="mini-card reveal" style="--d:.06s">
+          <span class="mi-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V11M12 20V5M19 20v-6"/><path d="M3 20h18"/></svg></span>
+          <h4>오늘의 보행 리포트</h4>
+          <p>내 길 안내를 시작하고 초록불로 통과할 때마다 연속 출석, 이번 주 안내, 아낀 대기 시간이 자동으로 쌓여요.</p>
+        </div>
+        <div class="mini-card reveal" style="--d:.12s">
+          <span class="mi-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.5h6l-1 5 3 2.5v1H7v-1l3-2.5z"/><path d="M12 13v7"/></svg></span>
+          <h4>자주 건너는 신호 고정</h4>
+          <p>많이 건너는 신호를 최대 3개까지 고정하면 지도 위 1초 핀 카드에서 남은 초를 바로 볼 수 있어요.</p>
+        </div>
+        <div class="mini-card reveal" style="--d:.18s">
+          <span class="mi-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M8.2 10.8l7.6-4M8.2 13.2l7.6 4"/></svg></span>
+          <h4>공유 링크 · 신호 코드</h4>
+          <p>교차로마다 링크와 코드가 있어요. 단톡방에 붙여 넣거나 검색창에 넣으면 그 신호로 바로 열려요.</p>
+        </div>
+        <div class="mini-card reveal" style="--d:.24s">
           <span class="mi-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.6l2.6 5.3 5.9.8-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.8z"/></svg></span>
           <h4>즐겨찾기</h4>
           <p>자주 건너는 곳을 별표로 저장하고, MY 탭에서 한 번에 열어요.</p>
         </div>
-        <div class="mini-card reveal" style="--d:.12s">
-          <span class="mi-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M8.2 10.8l7.6-4M8.2 13.2l7.6 4"/></svg></span>
-          <h4>공유 링크</h4>
-          <p>교차로마다 링크가 있어요. 단톡방에 붙여 넣으면 그 신호로 바로 열려요.</p>
-        </div>
-        <div class="mini-card reveal" style="--d:.18s">
+        <div class="mini-card reveal" style="--d:.3s">
           <span class="mi-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 3.6 4.1 10.4l6.4 2.7 2.7 6.4 7.2-15.9Z"/></svg></span>
           <h4>내 주변 신호</h4>
-          <p>지도 중심에서 가까운 순서로 주요 신호를 보여 줘요.</p>
+          <p>지도 중심에서 가까운 순서로 주요 신호를 보여 주고, 전체·신호 있음·실시간·확인 전으로 골라 볼 수 있어요.</p>
         </div>
       </div>
     </div>
@@ -293,7 +455,7 @@
         <span class="sc-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l7.5 3v5.2c0 4.6-3.2 7.8-7.5 8.8-4.3-1-7.5-4.2-7.5-8.8V6.5z"/><path d="M12 8.6v4.2"/><circle cx="12" cy="15.9" r=".7" fill="currentColor" stroke="none"/></svg></span>
         <div>
           <b>실제 보행 신호를 반드시 눈으로 확인하세요.</b>
-          <p>이 지도는 참고용이에요. 화면의 남은 초는 실제 신호와 조금 다를 수 있고, 실시간 연동이 끊기면 마지막으로 받은 값이 남아요. 휴대폰을 보며 길을 건너지 말고, 신호등과 주변 차량을 눈으로 확인한 뒤 건너세요.</p>
+          <p>이 지도는 참고용이에요. 화면의 남은 초는 실제 신호와 조금 다를 수 있고, 실시간 연동이 끊기면 마지막으로 받은 값이 남아요. 길안내와 AI 추천, 날씨 보정도 참고용이에요. 휴대폰을 보며 길을 건너지 말고, 신호등과 주변 차량을 눈으로 확인한 뒤 건너세요.</p>
         </div>
       </div>
 
@@ -319,20 +481,31 @@
           <span class="src-meta">76,093곳 추가<br>스냅샷 2027-01-01</span>
         </div>
         <div class="src-row" role="listitem">
+          <span class="src-id">OSM 경로</span>
+          <div class="src-main"><b>OpenStreetMap 보행 경로 안내</b><small>FOSSGIS routed-foot 공개 서버 · 실제 도로·골목·횡단보도를 따라가는 보행 경로</small></div>
+          <span class="src-meta">FOSSGIS routed-foot<br>© OpenStreetMap contributors</span>
+        </div>
+        <div class="src-row" role="listitem">
+          <span class="src-id">날씨</span>
+          <div class="src-main"><b>Open-Meteo 지역 날씨</b><small>현재 기온·강수·풍속으로 걸음 속도 보정 · 지도 중심 약 2km 단위</small></div>
+          <span class="src-meta">무료 · 키 없음<br>10분 캐시</span>
+        </div>
+        <div class="src-row" role="listitem">
           <span class="src-id">10381</span>
-          <div class="src-main"><b>서울 실시간 보행신호</b><small>서울 T-Data · 신호제어기 신호정보 및 잔여시간 현시 정보</small></div>
-          <span class="src-meta">17개 구 · 1,938곳<br>실시간 조회 · 참고용</span>
+          <div class="src-main"><b>서울 실시간 보행신호</b><small>서울 T-Data · 확인된 17개 구 2,058개 교차로 기준 · 신호제어기 신호정보 및 잔여시간 현시 정보</small></div>
+          <span class="src-meta">2,058개 중 1,938곳<br>실시간 조회 · 참고용</span>
         </div>
         <div class="src-row" role="listitem">
           <span class="src-id">15157604</span>
-          <div class="src-main"><b>울산 실시간 차량신호</b><small>행정안전부 · 전국 통합 교통안전 신호등 실시간 정보</small></div>
-          <span class="src-meta">394곳<br>참고용 · 보행신호 아님</span>
+          <div class="src-main"><b>울산 실시간 차량신호</b><small>행정안전부 · 399개 교차로 중 값이 있는 394곳 · 차량신호만 제공</small></div>
+          <span class="src-meta">399개 중 394곳<br>차량신호 · 보행신호 아님</span>
         </div>
       </div>
 
       <div class="cov-note reveal">
         <p><b>수록 현황</b> — 전국 <b>253개 지역 · 214,745곳</b>이에요. 횡단보도 121,997곳(그중 <b>52,822곳은 OSM에 신호 표기가 없는 무신호 횡단보도</b>)과 신호등 지점 92,737곳 등이에요. 서울은 25개 구 전체 39,831곳, 경기 52,837곳, 부산 16개 구 3,624곳, 대구 9개 구 1,738곳, 인천 6,584곳, 대전 30,550곳, 전북 17,913곳이에요. 표준데이터가 비어 있던 지역은 서울특별시 T-GIS(15113147 · 공공누리 제1유형)와 OpenStreetMap(ODbL)으로 보강했어요.</p>
-        <p class="cov-sub">OSM은 기여자 태그 기준이라 실제 시설과 다를 수 있고, 공식 자료와 30m 안에 겹치는 지점은 공식 자료를 우선했어요. 표준데이터 기준일은 2026년 11월, OSM 스냅샷은 2027-01-01이에요. 지도는 카카오맵을 사용해요.</p>
+        <p class="cov-sub">실시간 연동 수치는 2027-01-02에 직접 확인한 값이에요. 서울은 확인된 17개 구의 2,058개 교차로 중 1,938곳(94%)에 보행신호가 있었고, 나머지 8개 구는 아직 확인하지 않았어요. 울산은 399개 교차로 중 394곳에 차량신호 값이 있어요(보행신호 없음).</p>
+        <p class="cov-sub">OSM은 기여자 태그 기준이라 실제 시설과 다를 수 있고, 공식 자료와 30m 안에 겹치는 지점은 공식 자료를 우선했어요. 표준데이터 기준일은 2026년 11월, OSM 스냅샷은 2027-01-01이에요. 지도는 카카오맵, 보행 경로는 OpenStreetMap 보행 라우팅(FOSSGIS), 날씨는 Open-Meteo를 사용해요.</p>
         <p class="cov-sub" id="inspiration"><b>영감</b> — <a href="https://yonsei-signal.vercel.app" target="_blank" rel="noopener">호등이(연세대 앞 신호등 지도)</a>에서 영감을 받았어요.</p>
       </div>
     </div>
@@ -360,7 +533,7 @@
               <ul>
                 <li>전국 214,745곳 · 253개 지역</li>
                 <li>서울 실시간 보행신호</li>
-                <li>도보 판정 · 5초 전 알림</li>
+                <li>내 길 · 그린 웨이브</li>
                 <li>무료 · 앱 설치 없음</li>
               </ul>
             </div>
@@ -483,23 +656,35 @@
       <div class="faq-list reveal">
         <div class="faq-item">
           <h3 class="faq-q-h"><button class="faq-q" type="button" id="faq-q1" aria-expanded="false" aria-controls="faq-a1"><span>무료인가요?</span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
-          <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div class="faq-a-in"><p>네, 완전 무료예요. 결제도 광고도 없어요. 공공데이터와 지도 위에서 돌아가는 웹앱이라 앱을 설치하거나 로그인하지 않아도 지도를 바로 볼 수 있어요.</p></div></div>
+          <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div class="faq-a-in"><p>네, 완전 무료예요. 지금은 결제도 광고도 없어요. 공공데이터와 지도 위에서 돌아가는 웹앱이라 앱을 설치하거나 로그인하지 않아도 지도와 내 길을 바로 쓸 수 있어요. 꾸미기 상점도 초록 P로만 사고, 돈은 받지 않아요.</p></div></div>
         </div>
         <div class="faq-item">
           <h3 class="faq-q-h"><button class="faq-q" type="button" id="faq-q2" aria-expanded="false" aria-controls="faq-a2"><span>앱 설치해야 하나요?</span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
-          <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div class="faq-a-in"><p>아니요. 휴대폰이나 PC 브라우저에서 링크만 열면 바로 써요. 로그인 없이도 즐겨찾기와 측정 기록이 내 기기에 저장되고, 로그인하면 보정·댓글·즐겨찾기가 계정에 쌓이고 다른 사람의 보정과 실시간으로 맞춰져요.</p></div></div>
+          <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div class="faq-a-in"><p>아니요. 휴대폰이나 PC 브라우저에서 링크만 열면 바로 써요. 로그인 없이도 지도와 내 길을 쓸 수 있고, 즐겨찾기와 측정 기록은 내 기기에 저장돼요. 로그인하면 보정·댓글·즐겨찾기가 계정에 쌓이고 친구 기능이 열려요. 아이폰에서 휴대폰 알림을 받으려면 홈 화면에 추가한 뒤 열어야 해요.</p></div></div>
         </div>
         <div class="faq-item">
           <h3 class="faq-q-h"><button class="faq-q" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3"><span>우리 동네는 왜 예시값인가요?</span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
-          <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div class="faq-a-in"><p>지자체가 실시간 신호를 공개하지 않는 곳은 남은 시간을 알 수 없어요. 그래서 공공데이터에 있는 위치와 이름은 그대로 보여 주고, 초는 「예시값」이라고 표시해요. 현장에서 측정하면 「주민 실측」으로 바뀌고, 실시간 API와 연결된 곳은 「실시간 연동」으로 표시돼요. OSM에 신호 표기가 없는 무신호 횡단보도는 「무신호」 칩을 켜야 보여요.</p></div></div>
+          <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div class="faq-a-in"><p>지자체가 실시간 신호를 공개하지 않는 곳은 남은 시간을 알 수 없어요. 그래서 공공데이터에 있는 위치와 이름은 그대로 보여 주고, 초는 「예시값」이라고 표시해요. 현장에서 측정하면 「주민 실측」으로 바뀌고, 실시간 API와 연결된 곳은 「실시간 연동」으로 표시돼요. 신호 정보가 없는 지점은 「확인 전」 칩에서 볼 수 있어요.</p></div></div>
         </div>
         <div class="faq-item">
           <h3 class="faq-q-h"><button class="faq-q" type="button" id="faq-q4" aria-expanded="false" aria-controls="faq-a4"><span>잘못된 신호는 어떻게 고치나요?</span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
-          <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div class="faq-a-in"><p>교차로를 열고 「신호 맞추기」 탭에서 초록 → 깜빡임 → 빨강 → 다시 초록을 큰 버튼으로 한 번씩 눌러 주면 풀 사이클이 측정돼요. 전광판 숫자를 직접 입력할 수도 있어요. 다만 실시간 API와 연동된 신호는 공식 값이라 로그인해도 수정할 수 없어요.</p></div></div>
+          <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div class="faq-a-in"><p>교차로를 열고 「신호 맞추기」 탭에서 초록 → 깜빡임 → 빨강 → 다시 초록을 큰 버튼으로 한 번씩 눌러 주면 풀 사이클이 측정돼요. 전광판 숫자를 직접 입력할 수도 있어요. 상세 화면의 「실측이랑 달라요」·「여기 신호 없음」을 누르면 유형과 신호 ID가 채워진 제보창이 열리고, 보낸 문의는 내 문의에서 고치거나 지울 수 있어요. 실시간 API와 연동된 신호는 공식 값이라 로그인해도 수정할 수 없어요.</p></div></div>
         </div>
         <div class="faq-item">
           <h3 class="faq-q-h"><button class="faq-q" type="button" id="faq-q5" aria-expanded="false" aria-controls="faq-a5"><span>신호 값은 얼마나 정확한가요?</span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
-          <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div class="faq-a-in"><p>공공데이터포털 표준데이터(2026년 11월 기준)와 서울특별시 T-GIS(2026-11-10), OpenStreetMap(2027-01-01 스냅샷)을 기반으로 하고, 실시간 값도 참고용이에요. OSM에 신호 표기가 없는 52,822곳은 「무신호」 횡단보도로 구분해요. 실제 신호는 교통 상황에 따라 바뀔 수 있어요. 건너기 전에는 반드시 신호등을 눈으로 확인하세요.</p></div></div>
+          <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div class="faq-a-in"><p>공공데이터포털 표준데이터(2026년 11월 기준)와 서울특별시 T-GIS(2026-11-10), OpenStreetMap(2027-01-01 스냅샷)을 기반으로 하고, 실시간 값도 참고용이에요. OSM에 신호 표기가 없는 52,822곳은 신호 정보가 없는 횡단보도로 「확인 전」에 들어가요. 실제 신호는 교통 상황에 따라 바뀔 수 있으니 건너기 전에는 반드시 신호등을 눈으로 확인하세요.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q-h"><button class="faq-q" type="button" id="faq-q6" aria-expanded="false" aria-controls="faq-a6"><span>내 길 · 그린 웨이브는 어떻게 쓰나요?</span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+          <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6"><div class="faq-a-in"><p>하단 「내 길」 탭에서 자주 가는 곳과 걸음 속도를 정하면, 실제 보행 도로와 길 위 신호를 찾아 최적 출발 시각을 알려 줘요. 출발을 누르면 지도에 가는 길 안내 HUD가 뜨고, 60m 앞과 신호가 바뀌기 5초 전에 소리·진동(켜 두면 휴대폰 알림)으로 알려 드려요. 장소와 길은 이 기기에만 저장돼요.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q-h"><button class="faq-q" type="button" id="faq-q7" aria-expanded="false" aria-controls="faq-a7"><span>친구나 위치 공유는 안전한가요?</span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+          <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7"><div class="faq-a-in"><p>친구는 친구 코드(KR-U-XXXX)로 맺고, 한시적 위치는 3분·15분·30분만 보낼 수 있으며 「공유 끄기」로 바로 멈춰요. 상시 추적 기능은 없어요. 내 길을 공유할 때 「집」처럼 민감한 이름은 「출발지」·「도착지」로 가려지고, 이메일은 저장하거나 공개하지 않아요.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q-h"><button class="faq-q" type="button" id="faq-q8" aria-expanded="false" aria-controls="faq-a8"><span>초록 P와 쿠폰은 실제로 바꿀 수 있나요?</span><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3>
+          <div class="faq-a" id="faq-a8" role="region" aria-labelledby="faq-q8"><div class="faq-a-in"><p>초록 P는 신호 실측·제보·연속 출석으로 쌓이고, 꾸미기 상점에서 아바타 스킨·배경·칭호 11종과 바꿀 수 있어요. 쿠폰 교환소는 추후 준비 중이에요. 없는 혜택을 만들어 두지 않았어요.</p></div></div>
         </div>
       </div>
     </div>
@@ -521,6 +706,7 @@
       <a href="https://homy-ppd.github.io/kr-signal/" target="_blank" rel="noopener">초록불 지도 열기</a>
       <a href="#features">주요 기능</a>
       <a href="#live">실시간 연동</a>
+      <a href="#greenwave">내 길 · 그린 웨이브</a>
       <a href="#share">공유 카드</a>
       <a href="#install">홈 화면 추가</a>
       <a href="#faq">자주 묻는 질문</a>
@@ -531,6 +717,8 @@
       <a href="https://www.data.go.kr/data/15028198/standard.do" target="_blank" rel="noopener">전국신호등표준데이터 (15028198)</a>
       <a href="https://www.data.go.kr/data/15113147/fileData.do" target="_blank" rel="noopener">서울특별시 신호등 T_GIS (15113147)</a>
       <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors (ODbL)</a>
+      <a href="https://routing.openstreetmap.de/" target="_blank" rel="noopener">FOSSGIS 보행 경로 안내 (routed-foot)</a>
+      <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo 지역 날씨</a>
       <a href="https://www.data.go.kr/data/15157604/openapi.do" target="_blank" rel="noopener">전국 통합 교통안전 신호등 실시간 정보 (15157604)</a>
       <a href="https://t-data.seoul.go.kr/dataprovide/trafficdataviewopenapi.do?data_id=10381" target="_blank" rel="noopener">서울 T-Data 실시간 신호 정보 (10381)</a>
     </div>
